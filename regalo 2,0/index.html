@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Mi Amor ❤</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="pantalla">
+        <!-- PANTALLA DE INICIO -->
+        <div id="pantalla-inicio" class="glass-panel">
+            <h1 class="neon-text" style="font-size: 24px; margin-bottom: 5px;">¡Hola, Mi Amor!</h1>
+            <p style="color: #fff; font-size: 14px; margin-bottom: 20px;">He preparado un juego especial para celebrar tu cumpleaños. Sube el volumen de tu dispositivo para escuchar los efectos. ✨</p>
+            <button id="btn-comenzar" style="background: #ff2a6d; border-color: #ff2a6d; color: white; font-size: 16px; padding: 15px;">🎮 ENTRAR AL JUEGO</button>
+        </div>
+
+        <!-- Contenido del Juego -->
+        <div id="marcador" class="oculto">Atrapa 5 muestras de amor: <span id="puntos">0</span>/5</div>
+
+        <!-- Fase 2: Trivia -->
+        <div id="contenedor-trivia" class="oculto glass-panel">
+            <h2 id="pregunta-texto">¿Pregunta?</h2>
+            <div id="opciones-box"></div>
+        </div>
+
+        <!-- Fase 3: Recuerdos -->
+        <div id="contenedor-recuerdos" class="oculto glass-panel">
+            <h2 class="neon-text">✨ Recuerdo Desbloqueado ✨</h2>
+            <p id="recuerdo-texto">Texto del recuerdo...</p>
+            <button id="btn-siguiente-recuerdo">Continuar</button>
+        </div>
+
+        <!-- Fase 4: El Tarro -->
+        <div id="tarro" class="oculto">⚱</div>
+
+        <!-- Fase 5: Holograma Final -->
+        <div class="tarjeta-hologram oculto" id="carta-holo">
+            <div class="nucleo-energia" id="nucleo-btn"></div>
+            <div class="mensaje-neon">Feliz cumpleaños<br>amado mío ❤</div>
+        </div>
+        <div id="beso-emoji">💋</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
